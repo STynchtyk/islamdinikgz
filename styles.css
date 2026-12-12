@@ -310,7 +310,7 @@
   .links-content li:last-child { margin-bottom: 0; }
   .links-content a { color: var(--forest-700); text-decoration: underline; }
 
-  body.is-topic-view main > :not(.content-zone), body.is-topic-view .site-footer { display: none; }
+  body.is-topic-view main > :not(.content-zone) { display: none; }
   body.is-topic-view .content-zone { min-height: calc(100dvh - 54px); padding: 28px 0 64px; background: var(--page); }
   body.is-topic-view .reading-list { padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
   body.is-topic-view .reading-list > .section-heading, body.is-topic-view #topic-directory, body.is-topic-view #empty-state { display: none !important; }
@@ -356,6 +356,15 @@
   .site-footer nav strong { color: var(--gold-bright); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
   .site-footer nav a { color: rgba(255, 255, 255, .81); font-size: .77rem; font-weight: 650; }
   .site-footer nav a:hover { color: var(--gold-bright); }
+  .footer-visitor-count { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(150px, .7fr) minmax(250px, 1.3fr); align-items: start; gap: 20px; max-width: none !important; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, .16); }
+  .footer-visitor-count p { max-width: none !important; }
+  .footer-visitor-count strong { color: var(--gold-bright); font-variant-numeric: tabular-nums; }
+  .visitor-table-scroll { max-height: 260px; overflow: auto; }
+  .visitor-table { width: 100%; border-collapse: collapse; font-size: .76rem; }
+  .visitor-table caption { margin-bottom: 5px; color: var(--gold-bright); text-align: left; font-weight: 750; }
+  .visitor-table th, .visitor-table td { padding: 4px 8px; border-bottom: 1px solid rgba(255, 255, 255, .13); text-align: left; }
+  .visitor-table th { position: sticky; top: 0; background: #003c34; }
+  .visitor-table th:last-child, .visitor-table td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
 
   @media (max-width: 1100px) {
     .primary-nav { gap: 12px; }
@@ -452,4 +461,5 @@
     .reading-list { padding: 15px; }
     .footer-grid { grid-template-columns: 1fr; }
     .footer-brand { grid-column: auto; }
+    .footer-visitor-count { grid-template-columns: 1fr; }
   }
