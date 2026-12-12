@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const output = path.join(root, 'dist');
-const files = ['index.html','app.js','translation.js','sections.js','styles.css','assets','data','media'];
+const files = ['index.html','app.js','analytics.js','translation.js','sections.js','styles.css','assets','data','media'];
 for (const file of files) {
   if (!fs.existsSync(path.join(root,file))) throw new Error('Missing required site file: '+file);
 }
