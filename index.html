@@ -148,16 +148,19 @@
       <div class="footer-brand"><a class="brand brand-footer" href="#home"><span class="brand-symbol" aria-hidden="true">☾</span><span class="brand-copy"><b>ISLAM</b><strong>DINI</strong></span></a><p data-i18n="footerCopy">Өз алдынча даярдалган диний маалымат порталынын үлгүсү. Материалды колдонууда булагын белгилеңиз.</p></div>
       <nav aria-label="Footer navigation" data-i18n-aria="footerNavAria"><strong data-i18n="footerExplore">Багыттар</strong><a href="#home" data-i18n="navHome">Башкы бет</a><a href="#topics" data-i18n="navTopics">Темалар</a><a href="#library" data-i18n="navLibrary">Китепкана</a></nav>
       <nav aria-label="Footer resources" data-i18n-aria="footerResourcesAria"><strong data-i18n="footerUseful">Пайдалуу</strong><a href="#prayer" data-i18n="navPrayer">Намаз убактысы</a><a href="#answers" data-i18n="navAnswers">Суроо-жооп</a><a href="#explore" data-i18n="headerSearch">Издөө</a></nav>
-      <div class="footer-visitor-count" aria-live="polite">
-        <p><span data-i18n="visitorCounter">Жалпы келгендер:</span> <strong id="visitor-count">…</strong></p>
+      <section class="footer-visitor-count" aria-labelledby="visitor-section-title" aria-live="polite">
+        <div class="visitor-panel-heading">
+          <h2 id="visitor-section-title" data-i18n="visitorSectionTitle">Сайтыбыздын коноктору</h2>
+          <p class="visitor-total"><strong id="visitor-count">…</strong><span data-i18n="visitorTotalLabel">Жалпы коноктор</span></p>
+        </div>
         <div class="visitor-table-scroll">
           <table class="visitor-table">
-            <caption data-i18n="visitorTableTitle">Бардык мезгилдеги келүүлөр</caption>
+            <caption data-i18n="visitorTableTitle">Күндөр боюнча келгендер</caption>
             <thead><tr><th scope="col" data-i18n="visitorTableDate">Күн</th><th scope="col" data-i18n="visitorTableVisitors">Келгендер</th></tr></thead>
             <tbody id="visitor-days"><tr><td colspan="2">…</td></tr></tbody>
           </table>
         </div>
-      </div>
+      </section>
     </div></footer>
     <template id="questions-template">
       <article id="questions-content" class="article-reader-body questions-content" lang="ky">
